@@ -1,0 +1,194 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pyry\\source\\repos\\ToDoApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2DDC63D9-BB6A-49EA-86D9-193559491C8F}|TodoApp\\TodoApp.csproj|c:\\users\\pyry\\source\\repos\\todoapp\\todoapp\\viewmodels\\todoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DDC63D9-BB6A-49EA-86D9-193559491C8F}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\viewmodels\\todoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DDC63D9-BB6A-49EA-86D9-193559491C8F}|TodoApp\\TodoApp.csproj|c:\\users\\pyry\\source\\repos\\todoapp\\todoapp\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DDC63D9-BB6A-49EA-86D9-193559491C8F}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DDC63D9-BB6A-49EA-86D9-193559491C8F}|TodoApp\\TodoApp.csproj|c:\\users\\pyry\\source\\repos\\todoapp\\todoapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DDC63D9-BB6A-49EA-86D9-193559491C8F}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DDC63D9-BB6A-49EA-86D9-193559491C8F}|TodoApp\\TodoApp.csproj|c:\\users\\pyry\\source\\repos\\todoapp\\todoapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2DDC63D9-BB6A-49EA-86D9-193559491C8F}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DDC63D9-BB6A-49EA-86D9-193559491C8F}|TodoApp\\TodoApp.csproj|c:\\users\\pyry\\source\\repos\\todoapp\\todoapp\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DDC63D9-BB6A-49EA-86D9-193559491C8F}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DDC63D9-BB6A-49EA-86D9-193559491C8F}|TodoApp\\TodoApp.csproj|c:\\users\\pyry\\source\\repos\\todoapp\\todoapp\\converters\\stringtovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DDC63D9-BB6A-49EA-86D9-193559491C8F}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\converters\\stringtovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DDC63D9-BB6A-49EA-86D9-193559491C8F}|TodoApp\\TodoApp.csproj|c:\\users\\pyry\\source\\repos\\todoapp\\todoapp\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DDC63D9-BB6A-49EA-86D9-193559491C8F}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DDC63D9-BB6A-49EA-86D9-193559491C8F}|TodoApp\\TodoApp.csproj|c:\\users\\pyry\\source\\repos\\todoapp\\todoapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DDC63D9-BB6A-49EA-86D9-193559491C8F}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DDC63D9-BB6A-49EA-86D9-193559491C8F}|TodoApp\\TodoApp.csproj|c:\\users\\pyry\\source\\repos\\todoapp\\todoapp\\converters\\prioritytocolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DDC63D9-BB6A-49EA-86D9-193559491C8F}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\converters\\prioritytocolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DDC63D9-BB6A-49EA-86D9-193559491C8F}|TodoApp\\TodoApp.csproj|c:\\users\\pyry\\source\\repos\\todoapp\\todoapp\\converters\\booltostrikethroughconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DDC63D9-BB6A-49EA-86D9-193559491C8F}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\converters\\booltostrikethroughconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\pyry\\source\\repos\\ToDoApp\\ToDoApp\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "ToDoApp\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\pyry\\source\\repos\\ToDoApp\\ToDoApp\\MauiProgram.cs",
+              "RelativeToolTip": "ToDoApp\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T09:04:41.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\pyry\\source\\repos\\ToDoApp\\ToDoApp\\App.xaml.cs",
+              "RelativeDocumentMoniker": "ToDoApp\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\pyry\\source\\repos\\ToDoApp\\ToDoApp\\App.xaml.cs",
+              "RelativeToolTip": "ToDoApp\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:39:28.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\pyry\\source\\repos\\ToDoApp\\ToDoApp\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "ToDoApp\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\pyry\\source\\repos\\ToDoApp\\ToDoApp\\MainPage.xaml.cs",
+              "RelativeToolTip": "ToDoApp\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIAzwBsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:39:14.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PriorityToColorConverter.cs",
+              "DocumentMoniker": "C:\\Users\\pyry\\source\\repos\\ToDoApp\\ToDoApp\\Converters\\PriorityToColorConverter.cs",
+              "RelativeDocumentMoniker": "ToDoApp\\Converters\\PriorityToColorConverter.cs",
+              "ToolTip": "C:\\Users\\pyry\\source\\repos\\ToDoApp\\ToDoApp\\Converters\\PriorityToColorConverter.cs",
+              "RelativeToolTip": "ToDoApp\\Converters\\PriorityToColorConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:37:59.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StringToVisibilityConverter.cs",
+              "DocumentMoniker": "C:\\Users\\pyry\\source\\repos\\ToDoApp\\ToDoApp\\Converters\\StringToVisibilityConverter.cs",
+              "RelativeDocumentMoniker": "ToDoApp\\Converters\\StringToVisibilityConverter.cs",
+              "ToolTip": "C:\\Users\\pyry\\source\\repos\\ToDoApp\\ToDoApp\\Converters\\StringToVisibilityConverter.cs",
+              "RelativeToolTip": "ToDoApp\\Converters\\StringToVisibilityConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:37:22.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BoolToStrikethroughConverter.cs",
+              "DocumentMoniker": "C:\\Users\\pyry\\source\\repos\\ToDoApp\\ToDoApp\\Converters\\BoolToStrikethroughConverter.cs",
+              "RelativeDocumentMoniker": "ToDoApp\\Converters\\BoolToStrikethroughConverter.cs",
+              "ToolTip": "C:\\Users\\pyry\\source\\repos\\ToDoApp\\ToDoApp\\Converters\\BoolToStrikethroughConverter.cs",
+              "RelativeToolTip": "ToDoApp\\Converters\\BoolToStrikethroughConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:36:41.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\pyry\\source\\repos\\ToDoApp\\ToDoApp\\MainPage.xaml",
+              "RelativeDocumentMoniker": "ToDoApp\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\pyry\\source\\repos\\ToDoApp\\ToDoApp\\MainPage.xaml",
+              "RelativeToolTip": "ToDoApp\\MainPage.xaml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAwFoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-21T08:35:16.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TodoViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\pyry\\source\\repos\\ToDoApp\\ToDoApp\\ViewModels\\TodoViewModel.cs",
+              "RelativeDocumentMoniker": "ToDoApp\\ViewModels\\TodoViewModel.cs",
+              "ToolTip": "C:\\Users\\pyry\\source\\repos\\ToDoApp\\ToDoApp\\ViewModels\\TodoViewModel.cs",
+              "RelativeToolTip": "ToDoApp\\ViewModels\\TodoViewModel.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAQwJ8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:34:52.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DatabaseService.cs",
+              "DocumentMoniker": "C:\\Users\\pyry\\source\\repos\\ToDoApp\\ToDoApp\\Services\\DatabaseService.cs",
+              "RelativeDocumentMoniker": "ToDoApp\\Services\\DatabaseService.cs",
+              "ToolTip": "C:\\Users\\pyry\\source\\repos\\ToDoApp\\ToDoApp\\Services\\DatabaseService.cs",
+              "RelativeToolTip": "ToDoApp\\Services\\DatabaseService.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAxwG0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:33:52.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TodoItem.cs",
+              "DocumentMoniker": "C:\\Users\\pyry\\source\\repos\\ToDoApp\\ToDoApp\\Models\\TodoItem.cs",
+              "RelativeDocumentMoniker": "ToDoApp\\Models\\TodoItem.cs",
+              "ToolTip": "C:\\Users\\pyry\\source\\repos\\ToDoApp\\ToDoApp\\Models\\TodoItem.cs",
+              "RelativeToolTip": "ToDoApp\\Models\\TodoItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:32:58.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
